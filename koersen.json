@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29T17:35:44Z",
+ "bijgewerkt": "2026-11-29T18:35:44Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -117,9 +117,9 @@
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 59853.6094,
-   "r1m": -23.04,
-   "r1j": -34.12,
+   "koers": 60528.0117,
+   "r1m": -22.18,
+   "r1j": -33.38,
    "peildatum": "2026-11-29"
   },
   {
@@ -173,9 +173,9 @@
   {
    "sector": "Aardgas Europa (TTF)",
    "symbool": "TTF=F",
-   "koers": 84.85,
-   "r1m": -11.67,
-   "r1j": 188.92,
+   "koers": 83.005,
+   "r1m": -13.59,
+   "r1j": 182.64,
    "peildatum": "2026-11-27"
   },
   {
@@ -197,25 +197,25 @@
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1652.71,
-   "r1m": -26.53,
-   "r1j": -44.76,
+   "koers": 1666.8101,
+   "r1m": -25.9,
+   "r1j": -44.29,
    "peildatum": "2026-11-29"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 71.83,
-   "r1m": -24.78,
-   "r1j": -47.22,
+   "koers": 72.3,
+   "r1m": -24.29,
+   "r1j": -46.87,
    "peildatum": "2026-11-29"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.9439,
-   "r1m": -23.56,
-   "r1j": -57.16,
+   "koers": 0.9487,
+   "r1m": -23.17,
+   "r1j": -56.94,
    "peildatum": "2026-11-29"
   },
   {
