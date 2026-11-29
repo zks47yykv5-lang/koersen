@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29T20:35:43Z",
+ "bijgewerkt": "2026-11-29T21:35:44Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -117,9 +117,9 @@
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 60243.8984,
-   "r1m": -22.54,
-   "r1j": -33.69,
+   "koers": 59444.3789,
+   "r1m": -23.57,
+   "r1j": -34.57,
    "peildatum": "2026-11-29"
   },
   {
@@ -197,34 +197,34 @@
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1664.16,
-   "r1m": -26.02,
-   "r1j": -44.37,
+   "koers": 1640.3199,
+   "r1m": -27.08,
+   "r1j": -45.17,
    "peildatum": "2026-11-29"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 71.93,
-   "r1m": -24.68,
-   "r1j": -47.14,
+   "koers": 70.74,
+   "r1m": -25.92,
+   "r1j": -48.02,
    "peildatum": "2026-11-29"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.9435,
-   "r1m": -23.59,
-   "r1j": -57.18,
+   "koers": 0.9317,
+   "r1m": -24.55,
+   "r1j": -57.71,
    "peildatum": "2026-11-29"
   },
   {
    "sector": "Euro (EUR/USD)",
    "symbool": "EURUSD=X",
-   "koers": 1.0972,
-   "r1m": -1.8,
-   "r1j": -5.43,
-   "peildatum": "2026-11-27"
+   "koers": 1.0941,
+   "r1m": -1.93,
+   "r1j": -5.68,
+   "peildatum": "2026-11-29"
   },
   {
    "sector": "TSMC",
