@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T08:35:44Z",
+ "bijgewerkt": "2026-11-30T09:35:44Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -101,39 +101,39 @@
   {
    "sector": "Goud",
    "symbool": "GC=F",
-   "koers": 3679.1001,
-   "r1m": -5.64,
-   "r1j": -13.53,
+   "koers": 3682.5,
+   "r1m": -5.55,
+   "r1j": -13.45,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Olie (Brent)",
    "symbool": "BZ=F",
-   "koers": 91.57,
-   "r1m": -22.16,
-   "r1j": 44.89,
+   "koers": 91.84,
+   "r1m": -21.93,
+   "r1j": 45.32,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 59484.4805,
-   "r1m": -22.95,
-   "r1j": -34.19,
+   "koers": 59252.1719,
+   "r1m": -23.25,
+   "r1j": -34.45,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Euro Stoxx 50",
    "symbool": "^STOXX50E",
-   "koers": 6125.8101,
-   "r1m": -0.09,
-   "r1j": 8.07,
+   "koers": 6116.3501,
+   "r1m": -0.24,
+   "r1j": 7.91,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "AEX",
    "symbool": "^AEX",
-   "koers": 1102.3199,
+   "koers": 1102.37,
    "r1m": -2.83,
    "r1j": 16.85,
    "peildatum": "2026-11-30"
@@ -141,9 +141,9 @@
   {
    "sector": "DAX",
    "symbool": "^GDAXI",
-   "koers": 25519.6797,
-   "r1m": -1.16,
-   "r1j": 7.06,
+   "koers": 25483.6992,
+   "r1m": -1.3,
+   "r1j": 6.91,
    "peildatum": "2026-11-30"
   },
   {
@@ -157,17 +157,17 @@
   {
    "sector": "Zilver",
    "symbool": "SI=F",
-   "koers": 44.22,
-   "r1m": -9.93,
-   "r1j": -21.66,
+   "koers": 44.21,
+   "r1m": -9.95,
+   "r1j": -21.68,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Koper",
    "symbool": "HG=F",
-   "koers": 5.6155,
-   "r1m": -13.05,
-   "r1j": 8.29,
+   "koers": 5.596,
+   "r1m": -13.35,
+   "r1j": 7.92,
    "peildatum": "2026-11-30"
   },
   {
@@ -181,49 +181,49 @@
   {
    "sector": "Aardgas VS (Henry Hub)",
    "symbool": "NG=F",
-   "koers": 3.457,
-   "r1m": 19.29,
-   "r1j": -28.72,
+   "koers": 3.453,
+   "r1m": 19.15,
+   "r1j": -28.8,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Tarwe",
    "symbool": "ZW=F",
-   "koers": 601.75,
-   "r1m": -0.29,
-   "r1j": 13.32,
+   "koers": 600.25,
+   "r1m": -0.54,
+   "r1j": 13.04,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1658.47,
-   "r1m": -26.0,
-   "r1j": -44.57,
+   "koers": 1651.74,
+   "r1m": -26.3,
+   "r1j": -44.8,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 71.52,
-   "r1m": -25.67,
-   "r1j": -46.45,
+   "koers": 71.31,
+   "r1m": -25.89,
+   "r1j": -46.61,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.942,
-   "r1m": -24.9,
-   "r1j": -56.41,
+   "koers": 0.9351,
+   "r1m": -25.45,
+   "r1j": -56.73,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Euro (EUR/USD)",
    "symbool": "EURUSD=X",
-   "koers": 1.0925,
-   "r1m": -2.3,
-   "r1j": -5.81,
+   "koers": 1.0922,
+   "r1m": -2.33,
+   "r1j": -5.85,
    "peildatum": "2026-11-30"
   },
   {
@@ -317,33 +317,33 @@
   {
    "sector": "Rheinmetall",
    "symbool": "RHM.DE",
-   "koers": 795.8,
-   "r1m": -23.3,
-   "r1j": -46.25,
+   "koers": 783.35,
+   "r1m": -24.5,
+   "r1j": -47.09,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "BAE Systems",
    "symbool": "BA.L",
-   "koers": 1956.5,
-   "r1m": -5.48,
-   "r1j": 18.54,
+   "koers": 1951.0,
+   "r1m": -5.75,
+   "r1j": 18.21,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Saab",
    "symbool": "SAAB-B.ST",
-   "koers": 654.0,
-   "r1m": -3.14,
-   "r1j": 37.51,
+   "koers": 643.0,
+   "r1m": -4.77,
+   "r1j": 35.2,
    "peildatum": "2026-11-30"
   },
   {
    "sector": "Thales",
    "symbool": "HO.PA",
-   "koers": 240.8,
-   "r1m": 2.16,
-   "r1j": 6.83,
+   "koers": 240.6,
+   "r1m": 2.08,
+   "r1j": 6.74,
    "peildatum": "2026-11-30"
   },
   {
