@@ -1,125 +1,125 @@
 {
- "bijgewerkt": "2026-12-02T20:35:44Z",
+ "bijgewerkt": "2026-12-02T21:35:44Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
    "sector": "Energie",
    "symbool": "XLE",
-   "koers": 63.595,
-   "r1m": -5.43,
-   "r1j": 41.1,
+   "koers": 63.64,
+   "r1m": -5.37,
+   "r1j": 41.2,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Gezondheidszorg",
    "symbool": "XLV",
-   "koers": 183.8,
-   "r1m": -0.43,
-   "r1j": 19.07,
+   "koers": 183.84,
+   "r1m": -0.41,
+   "r1j": 19.1,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Dagelijkse consumptie",
    "symbool": "XLP",
-   "koers": 91.65,
-   "r1m": 0.9,
-   "r1j": 16.35,
+   "koers": 91.67,
+   "r1m": 0.92,
+   "r1j": 16.38,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Basismaterialen",
    "symbool": "XLB",
-   "koers": 51.6,
-   "r1m": -3.86,
-   "r1j": 16.78,
+   "koers": 51.56,
+   "r1m": -3.93,
+   "r1j": 16.69,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Vastgoed",
    "symbool": "XLRE",
-   "koers": 43.755,
-   "r1m": 0.26,
-   "r1j": 6.75,
+   "koers": 43.79,
+   "r1m": 0.34,
+   "r1j": 6.83,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Technologie",
    "symbool": "XLK",
-   "koers": 164.75,
-   "r1m": -5.44,
-   "r1j": 13.9,
+   "koers": 164.07,
+   "r1m": -5.83,
+   "r1j": 13.43,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Industrie",
    "symbool": "XLI",
-   "koers": 170.93,
-   "r1m": 0.72,
-   "r1j": 11.89,
+   "koers": 170.88,
+   "r1m": 0.69,
+   "r1j": 11.86,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Nutsbedrijven",
    "symbool": "XLU",
-   "koers": 44.525,
-   "r1m": 1.96,
-   "r1j": 1.33,
+   "koers": 44.5,
+   "r1m": 1.9,
+   "r1j": 1.27,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Financiële waarden",
    "symbool": "XLF",
-   "koers": 57.3154,
-   "r1m": -0.42,
-   "r1j": 8.47,
+   "koers": 57.21,
+   "r1m": -0.61,
+   "r1j": 8.27,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Cyclische consumptie",
    "symbool": "XLY",
-   "koers": 121.515,
-   "r1m": 2.84,
-   "r1j": 2.79,
+   "koers": 121.36,
+   "r1m": 2.71,
+   "r1j": 2.66,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Communicatiediensten",
    "symbool": "XLC",
-   "koers": 110.565,
+   "koers": 110.57,
    "r1m": 10.28,
-   "r1j": -4.05,
+   "r1j": -4.04,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "S&P 500",
    "symbool": "^GSPC",
-   "koers": 7415.02,
-   "r1m": -1.68,
-   "r1j": 8.58,
+   "koers": 7401.2598,
+   "r1m": -1.86,
+   "r1j": 8.37,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Goud",
    "symbool": "GC=F",
-   "koers": 3690.3999,
-   "r1m": -7.03,
-   "r1j": -12.57,
+   "koers": 3684.7,
+   "r1m": -7.18,
+   "r1j": -12.7,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Olie (Brent)",
    "symbool": "BZ=F",
-   "koers": 92.59,
-   "r1m": -11.63,
-   "r1j": 48.26,
+   "koers": 92.87,
+   "r1m": -11.36,
+   "r1j": 48.71,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 59660.9805,
-   "r1m": -22.19,
-   "r1j": -34.69,
+   "koers": 59179.4883,
+   "r1m": -22.82,
+   "r1j": -35.22,
    "peildatum": "2026-12-02"
   },
   {
@@ -157,17 +157,17 @@
   {
    "sector": "Zilver",
    "symbool": "SI=F",
-   "koers": 44.885,
-   "r1m": -11.5,
-   "r1j": -22.59,
+   "koers": 44.735,
+   "r1m": -11.8,
+   "r1j": -22.85,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Koper",
    "symbool": "HG=F",
-   "koers": 5.669,
-   "r1m": -13.36,
-   "r1j": 9.84,
+   "koers": 5.659,
+   "r1m": -13.52,
+   "r1j": 9.65,
    "peildatum": "2026-12-02"
   },
   {
@@ -181,9 +181,9 @@
   {
    "sector": "Aardgas VS (Henry Hub)",
    "symbool": "NG=F",
-   "koers": 3.524,
-   "r1m": 23.39,
-   "r1j": -27.19,
+   "koers": 3.52,
+   "r1m": 23.25,
+   "r1j": -27.27,
    "peildatum": "2026-12-02"
   },
   {
@@ -197,49 +197,49 @@
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1674.3,
-   "r1m": -25.55,
-   "r1j": -44.15,
+   "koers": 1658.74,
+   "r1m": -26.24,
+   "r1j": -44.67,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 72.58,
-   "r1m": -20.97,
-   "r1j": -47.66,
+   "koers": 71.68,
+   "r1m": -21.95,
+   "r1j": -48.31,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.9407,
-   "r1m": -24.61,
-   "r1j": -56.36,
+   "koers": 0.9331,
+   "r1m": -25.22,
+   "r1j": -56.71,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Euro (EUR/USD)",
    "symbool": "EURUSD=X",
-   "koers": 1.0841,
-   "r1m": -2.83,
-   "r1j": -6.6,
+   "koers": 1.084,
+   "r1m": -2.84,
+   "r1j": -6.61,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "TSMC",
    "symbool": "TSM",
-   "koers": 373.43,
-   "r1m": -6.32,
-   "r1j": 27.85,
+   "koers": 370.61,
+   "r1m": -7.03,
+   "r1j": 26.88,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Nvidia",
    "symbool": "NVDA",
-   "koers": 152.4787,
-   "r1m": -24.54,
-   "r1j": -15.97,
+   "koers": 151.72,
+   "r1m": -24.91,
+   "r1j": -16.39,
    "peildatum": "2026-12-02"
   },
   {
@@ -253,23 +253,23 @@
   {
    "sector": "Apple",
    "symbool": "AAPL",
-   "koers": 352.06,
-   "r1m": 4.06,
-   "r1j": 23.02,
+   "koers": 350.95,
+   "r1m": 3.73,
+   "r1j": 22.63,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Microsoft",
    "symbool": "MSFT",
-   "koers": 476.86,
-   "r1m": -5.97,
-   "r1j": -2.68,
+   "koers": 476.54,
+   "r1m": -6.03,
+   "r1j": -2.75,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Alphabet",
    "symbool": "GOOGL",
-   "koers": 291.625,
+   "koers": 291.63,
    "r1m": 4.53,
    "r1j": -7.66,
    "peildatum": "2026-12-02"
@@ -277,41 +277,41 @@
   {
    "sector": "Amazon",
    "symbool": "AMZN",
-   "koers": 261.35,
-   "r1m": 6.4,
-   "r1j": 11.49,
+   "koers": 262.47,
+   "r1m": 6.86,
+   "r1j": 11.97,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Tesla",
    "symbool": "TSLA",
-   "koers": 426.74,
-   "r1m": 5.68,
-   "r1j": -0.58,
+   "koers": 424.59,
+   "r1m": 5.14,
+   "r1j": -1.08,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "JPMorgan Chase",
    "symbool": "JPM",
-   "koers": 325.3801,
-   "r1m": -4.46,
-   "r1j": 5.68,
+   "koers": 325.1,
+   "r1m": -4.55,
+   "r1j": 5.59,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "ExxonMobil",
    "symbool": "XOM",
-   "koers": 162.95,
-   "r1m": -9.31,
-   "r1j": 41.23,
+   "koers": 163.06,
+   "r1m": -9.24,
+   "r1j": 41.32,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Lockheed Martin",
    "symbool": "LMT",
-   "koers": 604.44,
-   "r1m": -6.02,
-   "r1j": 36.81,
+   "koers": 606.65,
+   "r1m": -5.68,
+   "r1j": 37.31,
    "peildatum": "2026-12-02"
   },
   {
@@ -349,33 +349,33 @@
   {
    "sector": "CVS Health",
    "symbool": "CVS",
-   "koers": 83.89,
-   "r1m": -5.22,
-   "r1j": 8.08,
+   "koers": 84.2,
+   "r1m": -4.87,
+   "r1j": 8.48,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Cigna",
    "symbool": "CI",
-   "koers": 268.85,
-   "r1m": -8.92,
-   "r1j": -1.92,
+   "koers": 269.59,
+   "r1m": -8.67,
+   "r1j": -1.65,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "UnitedHealth",
    "symbool": "UNH",
-   "koers": 359.675,
-   "r1m": -10.18,
-   "r1j": 10.83,
+   "koers": 359.25,
+   "r1m": -10.29,
+   "r1j": 10.7,
    "peildatum": "2026-12-02"
   },
   {
    "sector": "Coinbase",
    "symbool": "COIN",
-   "koers": 107.82,
-   "r1m": -21.77,
-   "r1j": -59.04,
+   "koers": 108.1,
+   "r1m": -21.57,
+   "r1j": -58.94,
    "peildatum": "2026-12-02"
   }
  ],
