@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03T06:35:43Z",
+ "bijgewerkt": "2026-12-03T07:35:43Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -101,25 +101,25 @@
   {
    "sector": "Goud",
    "symbool": "GC=F",
-   "koers": 3691.3999,
-   "r1m": -6.32,
-   "r1j": -12.78,
+   "koers": 3692.5,
+   "r1m": -6.29,
+   "r1j": -12.76,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "Olie (Brent)",
    "symbool": "BZ=F",
-   "koers": 92.14,
-   "r1m": -11.06,
-   "r1j": 47.02,
+   "koers": 92.26,
+   "r1m": -10.95,
+   "r1j": 47.22,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 57298.9492,
-   "r1m": -25.92,
-   "r1j": -38.74,
+   "koers": 56260.3203,
+   "r1m": -27.26,
+   "r1j": -39.85,
    "peildatum": "2026-12-03"
   },
   {
@@ -157,17 +157,17 @@
   {
    "sector": "Zilver",
    "symbool": "SI=F",
-   "koers": 45.915,
-   "r1m": -7.41,
-   "r1j": -20.73,
+   "koers": 45.9,
+   "r1m": -7.44,
+   "r1j": -20.75,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "Koper",
    "symbool": "HG=F",
-   "koers": 5.6875,
-   "r1m": -10.83,
-   "r1j": 7.15,
+   "koers": 5.69,
+   "r1m": -10.79,
+   "r1j": 7.2,
    "peildatum": "2026-12-03"
   },
   {
@@ -181,49 +181,49 @@
   {
    "sector": "Aardgas VS (Henry Hub)",
    "symbool": "NG=F",
-   "koers": 3.501,
-   "r1m": 20.93,
-   "r1j": -29.91,
+   "koers": 3.485,
+   "r1m": 20.38,
+   "r1j": -30.23,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "Tarwe",
    "symbool": "ZW=F",
-   "koers": 596.0,
-   "r1m": -0.63,
-   "r1j": 10.83,
+   "koers": 594.0,
+   "r1m": -0.96,
+   "r1j": 10.46,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1602.4,
-   "r1m": -29.49,
-   "r1j": -49.79,
+   "koers": 1581.36,
+   "r1m": -30.42,
+   "r1j": -50.45,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 68.27,
-   "r1m": -26.53,
-   "r1j": -52.88,
+   "koers": 66.65,
+   "r1m": -28.27,
+   "r1j": -54.0,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.9058,
-   "r1m": -29.09,
-   "r1j": -58.86,
+   "koers": 0.8959,
+   "r1m": -29.86,
+   "r1j": -59.31,
    "peildatum": "2026-12-03"
   },
   {
    "sector": "Euro (EUR/USD)",
    "symbool": "EURUSD=X",
-   "koers": 1.0823,
-   "r1m": -3.3,
-   "r1j": -6.93,
+   "koers": 1.0828,
+   "r1m": -3.25,
+   "r1j": -6.88,
    "peildatum": "2026-12-03"
   },
   {
