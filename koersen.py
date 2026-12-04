@@ -1,6 +1,6 @@
 """Haalt koersen op via Yahoo Finance en schrijft koersen.json.
 Per markt: laatste slotkoers, peildatum, verandering over een maand en een jaar."""
-import json, sys, time
+import json, os, sys, time
 from datetime import datetime, timezone
 import pandas as pd
 import yfinance as yf
@@ -21,8 +21,10 @@ MARKTEN = {
     "ExxonMobil": "XOM", "Lockheed Martin": "LMT", "Rheinmetall": "RHM.DE",
     "BAE Systems": "BA.L", "Saab": "SAAB-B.ST", "Thales": "HO.PA",
     "CVS Health": "CVS", "Cigna": "CI", "UnitedHealth": "UNH", "Coinbase": "COIN",
+    "Wereld-ETF (VWCE)": "VWCE.DE",
 }
 RENTE = {"^TNX"}  # koers is een rente in procenten
+DAGREEKS = {"VWCE.DE": "historie/wereld_etf.csv"}  # ook de dagkoersen bewaren
 
 def eerder(reeks, maanden):
     doel = reeks.index[-1] - pd.DateOffset(months=maanden)
@@ -36,6 +38,11 @@ for markt, symbool in MARKTEN.items():
         reeks = h["Close"].dropna()
         if len(reeks) < 30:
             raise ValueError("te weinig koersen")
+        if symbool in DAGREEKS:
+            os.makedirs("historie", exist_ok=True)
+            dag = reeks.copy()
+            dag.index = dag.index.strftime("%Y-%m-%d")
+            dag.round(4).to_csv(DAGREEKS[symbool], header=["Close"], index_label="Date")
         nu, m1, j1 = float(reeks.iloc[-1]), eerder(reeks, 1), eerder(reeks, 12)
         if symbool in RENTE:
             r1m = None if m1 is None else round(-8 * (nu - m1), 1)
