@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05T09:35:43Z",
+ "bijgewerkt": "2026-12-05T10:35:45Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -117,9 +117,9 @@
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 44390.4414,
-   "r1m": -41.55,
-   "r1j": -50.34,
+   "koers": 43014.7695,
+   "r1m": -43.36,
+   "r1j": -51.88,
    "peildatum": "2026-12-05"
   },
   {
@@ -197,25 +197,25 @@
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1387.8,
-   "r1m": -37.89,
-   "r1j": -54.11,
+   "koers": 1381.78,
+   "r1m": -38.16,
+   "r1j": -54.31,
    "peildatum": "2026-12-05"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 56.71,
-   "r1m": -36.38,
-   "r1j": -57.46,
+   "koers": 55.99,
+   "r1m": -37.19,
+   "r1j": -58.0,
    "peildatum": "2026-12-05"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.7471,
-   "r1m": -38.05,
-   "r1j": -63.33,
+   "koers": 0.7394,
+   "r1m": -38.69,
+   "r1j": -63.71,
    "peildatum": "2026-12-05"
   },
   {
@@ -381,10 +381,10 @@
   {
    "sector": "Wereld-ETF (VWCE)",
    "symbool": "VWCE.DE",
-   "koers": 170.78,
-   "r1m": 1.62,
-   "r1j": 18.45,
-   "peildatum": "2026-12-03"
+   "koers": 168.96,
+   "r1m": -0.53,
+   "r1j": 16.89,
+   "peildatum": "2026-12-04"
   }
  ],
  "fouten": []
