@@ -1,247 +1,391 @@
 {
- "bijgewerkt": "2026-12-06T11:35:28Z",
+ "bijgewerkt": "2026-12-06T12:35:46Z",
  "bron": "Yahoo Finance via yfinance",
- "rows": [],
- "fouten": [
+ "rows": [
   {
    "sector": "Energie",
    "symbool": "XLE",
-   "fout": "te weinig koersen"
+   "koers": 62.91,
+   "r1m": -0.96,
+   "r1j": 36.43,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Gezondheidszorg",
    "symbool": "XLV",
-   "fout": "te weinig koersen"
+   "koers": 185.38,
+   "r1m": -2.26,
+   "r1j": 20.45,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Dagelijkse consumptie",
    "symbool": "XLP",
-   "fout": "te weinig koersen"
+   "koers": 92.62,
+   "r1m": 0.74,
+   "r1j": 18.06,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Basismaterialen",
    "symbool": "XLB",
-   "fout": "te weinig koersen"
+   "koers": 52.59,
+   "r1m": -2.43,
+   "r1j": 18.89,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Vastgoed",
    "symbool": "XLRE",
-   "fout": "te weinig koersen"
+   "koers": 44.36,
+   "r1m": -1.68,
+   "r1j": 8.2,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Technologie",
    "symbool": "XLK",
-   "fout": "te weinig koersen"
+   "koers": 160.81,
+   "r1m": -8.89,
+   "r1j": 10.5,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Industrie",
    "symbool": "XLI",
-   "fout": "te weinig koersen"
+   "koers": 170.65,
+   "r1m": 0.7,
+   "r1j": 10.09,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Nutsbedrijven",
    "symbool": "XLU",
-   "fout": "te weinig koersen"
+   "koers": 44.41,
+   "r1m": 1.83,
+   "r1j": 1.6,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Financiële waarden",
    "symbool": "XLF",
-   "fout": "te weinig koersen"
+   "koers": 56.45,
+   "r1m": -4.65,
+   "r1j": 5.2,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Cyclische consumptie",
    "symbool": "XLY",
-   "fout": "te weinig koersen"
+   "koers": 119.95,
+   "r1m": -1.95,
+   "r1j": 0.74,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Communicatiediensten",
    "symbool": "XLC",
-   "fout": "te weinig koersen"
+   "koers": 108.03,
+   "r1m": 2.92,
+   "r1j": -6.7,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "S&P 500",
    "symbool": "^GSPC",
-   "fout": "te weinig koersen"
+   "koers": 7297.0698,
+   "r1m": -5.09,
+   "r1j": 6.42,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Goud",
    "symbool": "GC=F",
-   "fout": "te weinig koersen"
+   "koers": 3783.3,
+   "r1m": -7.11,
+   "r1j": -10.83,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Olie (Brent)",
    "symbool": "BZ=F",
-   "fout": "te weinig koersen"
+   "koers": 91.63,
+   "r1m": -3.16,
+   "r1j": 44.85,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "fout": "te weinig koersen"
+   "koers": 46299.0391,
+   "r1m": -38.88,
+   "r1j": -48.14,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "Euro Stoxx 50",
    "symbool": "^STOXX50E",
-   "fout": "te weinig koersen"
+   "koers": 6201.54,
+   "r1m": -1.02,
+   "r1j": 8.45,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "AEX",
    "symbool": "^AEX",
-   "fout": "te weinig koersen"
+   "koers": 1118.39,
+   "r1m": -1.58,
+   "r1j": 18.0,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "DAX",
    "symbool": "^GDAXI",
-   "fout": "te weinig koersen"
+   "koers": 25917.0508,
+   "r1m": -1.97,
+   "r1j": 8.52,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Staatsobligaties VS (10 jaar)",
    "symbool": "^TNX",
-   "fout": "te weinig koersen"
+   "koers": 5.022,
+   "r1m": -1.0,
+   "r1j": -7.3,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Zilver",
    "symbool": "SI=F",
-   "fout": "te weinig koersen"
+   "koers": 46.123,
+   "r1m": -11.51,
+   "r1j": -18.86,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Koper",
    "symbool": "HG=F",
-   "fout": "te weinig koersen"
+   "koers": 5.6555,
+   "r1m": -11.67,
+   "r1j": 6.88,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Aardgas Europa (TTF)",
    "symbool": "TTF=F",
-   "fout": "te weinig koersen"
+   "koers": 80.203,
+   "r1m": -8.95,
+   "r1j": 196.08,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Aardgas VS (Henry Hub)",
    "symbool": "NG=F",
-   "fout": "te weinig koersen"
+   "koers": 3.584,
+   "r1m": 21.12,
+   "r1j": -29.21,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Tarwe",
    "symbool": "ZW=F",
-   "fout": "te weinig koersen"
+   "koers": 584.5,
+   "r1m": -2.34,
+   "r1j": 8.04,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "fout": "te weinig koersen"
+   "koers": 1432.63,
+   "r1m": -35.9,
+   "r1j": -52.88,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "fout": "te weinig koersen"
+   "koers": 61.13,
+   "r1m": -32.12,
+   "r1j": -53.81,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "fout": "te weinig koersen"
+   "koers": 0.7676,
+   "r1m": -34.84,
+   "r1j": -62.24,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "Euro (EUR/USD)",
    "symbool": "EURUSD=X",
-   "fout": "te weinig koersen"
+   "koers": 1.0813,
+   "r1m": -3.52,
+   "r1j": -7.32,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "TSMC",
    "symbool": "TSM",
-   "fout": "te weinig koersen"
+   "koers": 358.41,
+   "r1m": -9.44,
+   "r1j": 22.35,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Nvidia",
    "symbool": "NVDA",
-   "fout": "te weinig koersen"
+   "koers": 138.81,
+   "r1m": -30.64,
+   "r1j": -24.3,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "ASML",
    "symbool": "ASML.AS",
-   "fout": "te weinig koersen"
+   "koers": 1235.0,
+   "r1m": -7.67,
+   "r1j": 29.01,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Apple",
    "symbool": "AAPL",
-   "fout": "te weinig koersen"
+   "koers": 345.87,
+   "r1m": -1.04,
+   "r1j": 23.22,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Microsoft",
    "symbool": "MSFT",
-   "fout": "te weinig koersen"
+   "koers": 450.0,
+   "r1m": -19.04,
+   "r1j": -6.41,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Alphabet",
    "symbool": "GOOGL",
-   "fout": "te weinig koersen"
+   "koers": 285.39,
+   "r1m": -1.23,
+   "r1j": -10.15,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Amazon",
    "symbool": "AMZN",
-   "fout": "te weinig koersen"
+   "koers": 254.52,
+   "r1m": -4.33,
+   "r1j": 11.09,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Tesla",
    "symbool": "TSLA",
-   "fout": "te weinig koersen"
+   "koers": 410.65,
+   "r1m": 6.61,
+   "r1j": -9.65,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "JPMorgan Chase",
    "symbool": "JPM",
-   "fout": "te weinig koersen"
+   "koers": 317.85,
+   "r1m": -9.73,
+   "r1j": 0.55,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "ExxonMobil",
    "symbool": "XOM",
-   "fout": "te weinig koersen"
+   "koers": 162.3,
+   "r1m": -4.12,
+   "r1j": 38.55,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Lockheed Martin",
    "symbool": "LMT",
-   "fout": "te weinig koersen"
+   "koers": 627.11,
+   "r1m": 5.39,
+   "r1j": 39.87,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Rheinmetall",
    "symbool": "RHM.DE",
-   "fout": "te weinig koersen"
+   "koers": 800.2,
+   "r1m": -20.25,
+   "r1j": -48.04,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "BAE Systems",
    "symbool": "BA.L",
-   "fout": "te weinig koersen"
+   "koers": 2079.0,
+   "r1m": 4.58,
+   "r1j": 23.27,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Saab",
    "symbool": "SAAB-B.ST",
-   "fout": "te weinig koersen"
+   "koers": 689.7,
+   "r1m": 7.4,
+   "r1j": 44.21,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Thales",
    "symbool": "HO.PA",
-   "fout": "te weinig koersen"
+   "koers": 260.3,
+   "r1m": 14.42,
+   "r1j": 15.84,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "CVS Health",
    "symbool": "CVS",
-   "fout": "te weinig koersen"
+   "koers": 86.05,
+   "r1m": 7.62,
+   "r1j": 12.12,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Cigna",
    "symbool": "CI",
-   "fout": "te weinig koersen"
+   "koers": 273.82,
+   "r1m": -10.34,
+   "r1j": 2.01,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "UnitedHealth",
    "symbool": "UNH",
-   "fout": "te weinig koersen"
+   "koers": 362.16,
+   "r1m": -11.53,
+   "r1j": 8.6,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Coinbase",
    "symbool": "COIN",
-   "fout": "te weinig koersen"
+   "koers": 91.32,
+   "r1m": -39.72,
+   "r1j": -66.68,
+   "peildatum": "2026-12-04"
   },
   {
    "sector": "Wereld-ETF (VWCE)",
    "symbool": "VWCE.DE",
-   "fout": "te weinig koersen"
+   "koers": 168.96,
+   "r1m": -0.53,
+   "r1j": 16.89,
+   "peildatum": "2026-12-04"
   }
- ]
+ ],
+ "fouten": []
 }
