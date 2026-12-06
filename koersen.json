@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05T21:35:44Z",
+ "bijgewerkt": "2026-12-06T06:35:45Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -117,10 +117,10 @@
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 43727.6992,
-   "r1m": -42.42,
-   "r1j": -51.08,
-   "peildatum": "2026-12-05"
+   "koers": 43839.0508,
+   "r1m": -42.12,
+   "r1j": -50.89,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "Euro Stoxx 50",
@@ -157,17 +157,17 @@
   {
    "sector": "Zilver",
    "symbool": "SI=F",
-   "koers": 45.683,
-   "r1m": -12.35,
-   "r1j": -19.64,
+   "koers": 46.123,
+   "r1m": -11.51,
+   "r1j": -18.86,
    "peildatum": "2026-12-04"
   },
   {
    "sector": "Koper",
    "symbool": "HG=F",
-   "koers": 5.578,
-   "r1m": -12.88,
-   "r1j": 5.41,
+   "koers": 5.6555,
+   "r1m": -11.67,
+   "r1j": 6.88,
    "peildatum": "2026-12-04"
   },
   {
@@ -189,34 +189,34 @@
   {
    "sector": "Tarwe",
    "symbool": "ZW=F",
-   "koers": 557.5,
-   "r1m": -6.85,
-   "r1j": 3.05,
+   "koers": 584.5,
+   "r1m": -2.34,
+   "r1j": 8.04,
    "peildatum": "2026-12-04"
   },
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1339.2,
-   "r1m": -40.07,
-   "r1j": -55.72,
-   "peildatum": "2026-12-05"
+   "koers": 1390.9,
+   "r1m": -37.77,
+   "r1j": -54.25,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 56.97,
-   "r1m": -36.09,
-   "r1j": -57.27,
-   "peildatum": "2026-12-05"
+   "koers": 58.59,
+   "r1m": -34.94,
+   "r1j": -55.73,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.7399,
-   "r1m": -38.65,
-   "r1j": -63.69,
-   "peildatum": "2026-12-05"
+   "koers": 0.7408,
+   "r1m": -37.12,
+   "r1j": -63.55,
+   "peildatum": "2026-12-06"
   },
   {
    "sector": "Euro (EUR/USD)",
