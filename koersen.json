@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06T08:35:45Z",
+ "bijgewerkt": "2026-12-06T09:35:44Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -117,9 +117,9 @@
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 43954.0391,
-   "r1m": -41.97,
-   "r1j": -50.76,
+   "koers": 44106.5312,
+   "r1m": -41.77,
+   "r1j": -50.59,
    "peildatum": "2026-12-06"
   },
   {
@@ -197,7 +197,7 @@
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1396.83,
+   "koers": 1396.85,
    "r1m": -37.5,
    "r1j": -54.05,
    "peildatum": "2026-12-06"
@@ -205,17 +205,17 @@
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 59.13,
-   "r1m": -34.34,
-   "r1j": -55.32,
+   "koers": 59.02,
+   "r1m": -34.47,
+   "r1j": -55.41,
    "peildatum": "2026-12-06"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.7436,
-   "r1m": -36.88,
-   "r1j": -63.42,
+   "koers": 0.7429,
+   "r1m": -36.94,
+   "r1j": -63.45,
    "peildatum": "2026-12-06"
   },
   {
