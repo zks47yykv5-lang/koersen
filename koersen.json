@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T06:35:45Z",
+ "bijgewerkt": "2026-12-08T07:35:46Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -101,25 +101,25 @@
   {
    "sector": "Goud",
    "symbool": "GC=F",
-   "koers": 3810.1001,
-   "r1m": -6.5,
+   "koers": 3810.3999,
+   "r1m": -6.49,
    "r1j": -9.66,
    "peildatum": "2026-12-08"
   },
   {
    "sector": "Olie (Brent)",
    "symbool": "BZ=F",
-   "koers": 89.61,
-   "r1m": -8.86,
-   "r1j": 43.4,
+   "koers": 89.44,
+   "r1m": -9.03,
+   "r1j": 43.13,
    "peildatum": "2026-12-08"
   },
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 47602.7617,
-   "r1m": -36.18,
-   "r1j": -47.48,
+   "koers": 47450.8281,
+   "r1m": -36.38,
+   "r1j": -47.65,
    "peildatum": "2026-12-08"
   },
   {
@@ -157,17 +157,17 @@
   {
    "sector": "Zilver",
    "symbool": "SI=F",
-   "koers": 45.955,
-   "r1m": -11.29,
-   "r1j": -20.46,
+   "koers": 45.965,
+   "r1m": -11.27,
+   "r1j": -20.45,
    "peildatum": "2026-12-08"
   },
   {
    "sector": "Koper",
    "symbool": "HG=F",
-   "koers": 5.617,
-   "r1m": -9.67,
-   "r1j": 4.71,
+   "koers": 5.629,
+   "r1m": -9.47,
+   "r1j": 4.93,
    "peildatum": "2026-12-08"
   },
   {
@@ -181,41 +181,41 @@
   {
    "sector": "Aardgas VS (Henry Hub)",
    "symbool": "NG=F",
-   "koers": 3.525,
-   "r1m": 17.58,
-   "r1j": -28.24,
+   "koers": 3.542,
+   "r1m": 18.15,
+   "r1j": -27.89,
    "peildatum": "2026-12-08"
   },
   {
    "sector": "Tarwe",
    "symbool": "ZW=F",
-   "koers": 582.5,
-   "r1m": -1.48,
-   "r1j": 8.68,
+   "koers": 583.0,
+   "r1m": -1.4,
+   "r1j": 8.77,
    "peildatum": "2026-12-08"
   },
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1453.33,
-   "r1m": -31.48,
-   "r1j": -53.5,
+   "koers": 1434.9399,
+   "r1m": -32.35,
+   "r1j": -54.08,
    "peildatum": "2026-12-08"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 59.98,
-   "r1m": -30.45,
-   "r1j": -55.0,
+   "koers": 59.28,
+   "r1m": -31.26,
+   "r1j": -55.52,
    "peildatum": "2026-12-08"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.7966,
-   "r1m": -28.26,
-   "r1j": -61.57,
+   "koers": 0.789,
+   "r1m": -28.95,
+   "r1j": -61.94,
    "peildatum": "2026-12-08"
   },
   {
