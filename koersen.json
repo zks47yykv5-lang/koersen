@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14T09:35:45Z",
+ "bijgewerkt": "2026-12-14T10:35:45Z",
  "bron": "Yahoo Finance via yfinance",
  "rows": [
   {
@@ -101,23 +101,23 @@
   {
    "sector": "Goud",
    "symbool": "GC=F",
-   "koers": 3713.0,
-   "r1m": -4.46,
-   "r1j": -14.22,
+   "koers": 3707.5,
+   "r1m": -4.6,
+   "r1j": -14.34,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Olie (Brent)",
    "symbool": "BZ=F",
-   "koers": 83.87,
-   "r1m": -12.49,
-   "r1j": 37.22,
+   "koers": 84.27,
+   "r1m": -12.07,
+   "r1j": 37.88,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Bitcoin",
    "symbool": "BTC-USD",
-   "koers": 46817.9805,
+   "koers": 46822.5508,
    "r1m": -26.99,
    "r1j": -46.9,
    "peildatum": "2026-12-14"
@@ -125,25 +125,25 @@
   {
    "sector": "Euro Stoxx 50",
    "symbool": "^STOXX50E",
-   "koers": 6104.7798,
-   "r1m": -4.42,
-   "r1j": 6.71,
+   "koers": 6086.79,
+   "r1m": -4.7,
+   "r1j": 6.4,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "AEX",
    "symbool": "^AEX",
-   "koers": 1110.02,
-   "r1m": -2.71,
-   "r1j": 18.14,
+   "koers": 1108.47,
+   "r1m": -2.85,
+   "r1j": 17.97,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "DAX",
    "symbool": "^GDAXI",
-   "koers": 25436.0801,
-   "r1m": -4.91,
-   "r1j": 5.17,
+   "koers": 25336.3008,
+   "r1m": -5.28,
+   "r1j": 4.75,
    "peildatum": "2026-12-14"
   },
   {
@@ -157,17 +157,17 @@
   {
    "sector": "Zilver",
    "symbool": "SI=F",
-   "koers": 42.94,
-   "r1m": -12.42,
-   "r1j": -30.02,
+   "koers": 42.795,
+   "r1m": -12.72,
+   "r1j": -30.26,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Koper",
    "symbool": "HG=F",
-   "koers": 5.3935,
-   "r1m": -11.28,
-   "r1j": 2.08,
+   "koers": 5.374,
+   "r1m": -11.6,
+   "r1j": 1.71,
    "peildatum": "2026-12-14"
   },
   {
@@ -181,49 +181,49 @@
   {
    "sector": "Aardgas VS (Henry Hub)",
    "symbool": "NG=F",
-   "koers": 3.933,
-   "r1m": 21.76,
-   "r1j": -4.38,
+   "koers": 3.922,
+   "r1m": 21.42,
+   "r1j": -4.64,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Tarwe",
    "symbool": "ZW=F",
-   "koers": 558.0,
-   "r1m": -5.94,
-   "r1j": 4.4,
+   "koers": 558.75,
+   "r1m": -5.82,
+   "r1j": 4.54,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Ether",
    "symbool": "ETH-USD",
-   "koers": 1462.53,
-   "r1m": -17.33,
-   "r1j": -52.21,
+   "koers": 1455.8101,
+   "r1m": -17.71,
+   "r1j": -52.43,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Solana",
    "symbool": "SOL-USD",
-   "koers": 57.2,
-   "r1m": -18.49,
-   "r1j": -55.82,
+   "koers": 57.26,
+   "r1m": -18.41,
+   "r1j": -55.78,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "XRP",
    "symbool": "XRP-USD",
-   "koers": 0.7756,
-   "r1m": -15.05,
-   "r1j": -60.81,
+   "koers": 0.7766,
+   "r1m": -14.94,
+   "r1j": -60.76,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Euro (EUR/USD)",
    "symbool": "EURUSD=X",
-   "koers": 1.0765,
-   "r1m": -2.58,
-   "r1j": -8.3,
+   "koers": 1.0758,
+   "r1m": -2.64,
+   "r1j": -8.36,
    "peildatum": "2026-12-14"
   },
   {
@@ -245,9 +245,9 @@
   {
    "sector": "ASML",
    "symbool": "ASML.AS",
-   "koers": 1231.4,
-   "r1m": -8.02,
-   "r1j": 33.08,
+   "koers": 1228.6,
+   "r1m": -8.23,
+   "r1j": 32.78,
    "peildatum": "2026-12-14"
   },
   {
@@ -317,33 +317,33 @@
   {
    "sector": "Rheinmetall",
    "symbool": "RHM.DE",
-   "koers": 816.3,
-   "r1m": 6.64,
-   "r1j": -49.49,
+   "koers": 804.0,
+   "r1m": 5.03,
+   "r1j": -50.25,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "BAE Systems",
    "symbool": "BA.L",
-   "koers": 2119.0,
-   "r1m": 12.35,
-   "r1j": 24.61,
+   "koers": 2106.0,
+   "r1m": 11.66,
+   "r1j": 23.85,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Saab",
    "symbool": "SAAB-B.ST",
-   "koers": 714.0,
-   "r1m": 14.7,
-   "r1j": 40.63,
+   "koers": 708.3,
+   "r1m": 13.78,
+   "r1j": 39.51,
    "peildatum": "2026-12-14"
   },
   {
    "sector": "Thales",
    "symbool": "HO.PA",
-   "koers": 272.8,
-   "r1m": 20.12,
-   "r1j": 18.04,
+   "koers": 271.8,
+   "r1m": 19.68,
+   "r1j": 17.61,
    "peildatum": "2026-12-14"
   },
   {
@@ -381,9 +381,9 @@
   {
    "sector": "Wereld-ETF (VWCE)",
    "symbool": "VWCE.DE",
-   "koers": 165.12,
-   "r1m": -2.79,
-   "r1j": 15.32,
+   "koers": 164.66,
+   "r1m": -3.06,
+   "r1j": 15.0,
    "peildatum": "2026-12-14"
   }
  ],
